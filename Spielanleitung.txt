@@ -1,0 +1,123 @@
+PINGUIN BOMBE  |  Version 1.0  |  Autor: R.Bruns (Mastertac)  |  Linux x86-64
+
+Zum Starten siehe Installation.txt.
+F11 schaltet Vollbild um. Esc oder M führt zurück ins Hauptmenü.
+P hält das Spiel an und setzt es fort. In der Pause des freien Spiels führt L zur Levelwahl.
+Menüs steuerst du mit der Maus oder Pfeilen und Enter. Links/rechts wechselt Einstellungen.
+Im Story-Modus speichert das Spiel nach jedem Sieg den nächsten Abschnitt und geht ohne Zwischen-Vormenü direkt ins nächste Level-Intro über. Nach dem Sieg in Level 25 erwartet dich eine festliche Abschluss-Animation mit persönlicher Gratulation, winkendem Tux, Nordlichtern, Feuerwerk, Konfetti und dem wiedervereinten Blauen Kristall.
+Tux ist der Held der 25-Kapitel-Story um den zerschlagenen Blauen Kristall und seine fünf Planeten-Splitter. Direkt nach Auswahl von Story oder einem Level läuft das animierte Comic-Level-Intro mit eigenem Kapitel-Untertitel, Tux-Spruch, Missionsziel und Helden-gegen-Gegner-Duell; das Level startet erst nach einem Klick auf „Los geht's!“ (oder per Enter, Leertaste bzw. Taste A; Esc führt ins Menü).
+Im Titelmenü stehen Story, Battle und Challenge sowie Setup, Extras, Ton, Highscore und „Über das Game“ bereit.
+Die Taste L öffnet im Titelmenü die Auswahl aller 25 Level; jedes lässt sich sofort starten, der Story-Fortschritt bleibt unberührt.
+Im Setup lässt sich Musik mit der Maus oder links/rechts von 0 bis 100 % regeln.
+Speichern und zurück übernimmt die Lautstärke. Ton aus schaltet auch die Effekte stumm.
+Highscore zeigt die zehn besten Durchgänge samt Spielernamen für Story, freies Spiel und Zeitjagd.
+Direkt beim Spielstart (sowie bei neuen Top-10-Ergebnissen) öffnet sich eine kompakte Namensabfrage direkt über dem weichgezeichneten Menü für die Highscore-Liste; per Tastatur lässt sich sofort tippen, und sobald ein Button am Gamepad bzw. Steam Controller gedrückt wird, blendet sich die Bildschirmtastatur ein. Wird sie ohne Namen nur mit Enter übersprungen, erhält der Spieler automatisch den Namen „Mr. Nobody“.
+Die Speicherorte der Profile stehen in Installation.txt.
+
+P1  Pfeiltasten + Leertaste
+P2  WASD + E
+P3  IJKL + O
+P4  TFGH + Y
+P5  Ziffernblock 8456 + 0
+Setup im Startmenü öffnet die Einstellungen für Fenster, Vollbild und Auflösung.
+Steam Controller · Vollständige Unterstützung für Steam Controller 1 & 2 (Puck, USB, Bluetooth), Steam Deck und Steam Virtual Gamepad.
+Im Menü und Spiel funktionieren Stick, Steuerkreuz, Bestätigen (A), Pause (Menü/Start), Zurück (B) und im freien Spiel Levelwahl (X).
+Unter Setup → Tastenbelegung kannst du alle 7 Controller-Aktionen (Oben, Links, Unten, Rechts, Bombe, Pause, Zurück) frei auf beliebige Tasten, Trigger (L2/R2), Schultertasten (L1/R1), Rücktasten (Grip L4/R4/L5/R5), Sticks, Trackpads oder das Steuerkreuz belegen.
+Im Setup zeigt Aktiv bzw. Taste live alle gedrückten Aktionen und Controller-Knöpfe an.
+Wähle für andere Joypads unter Gerät den Namen des angeschlossenen Controllers.
+Die Belegung wird je Gerätekennung (und für den Steam Controller verbindungsübergreifend über Puck/USB/Bluetooth) gespeichert. Identische Modelle unterscheiden sich durch ihre Anschlussreihenfolge.
+Wähle eine Aktion mit Enter oder A und drücke die gewünschte Taste, den Knopf, Trigger, das Grip-Paddle oder die Stick-/Trackpad-Richtung.
+Esc oder Rechtsklick bricht die Eingabe ab; Entf/Backspace setzt die ausgewählte Belegung auf Standard zurück. Schon belegte Tasten werden automatisch getauscht.
+Speichern und zurück übernimmt die Änderungen in setup.json.
+Bei vielen gleichzeitigen Eingaben können Tastaturen einzelne Tasten verschlucken.
+
+Laufe gegen eine Kiste oder ein anderes sprengbares Hindernis, um es auf ein freies Feld zu schieben. Versteckte Extras wandern mit.
+Laufe gegen eine Bombe direkt vor dir, um sie auf freie Felder wegzutreten. Eigene gelegte Bomben zählen (auch weggetreten oder geworfen) jeweils als eine Bombe gegen dein Bombenlimit; weggetretene gegnerische Bomben zählen nicht gegen dein Bombenlimit.
+Das Blitzherz schenkt ein Leben und erhöht das Tempo bis maximal 10.
+Die Vorschau zeigt die Startaufstellung und die Gegner des Abschnitts.
+Jedes Level hat eigene sprengbare Hindernisse, etwa Laubkisten, Korallen oder Mondgestein.
+Sprenge sie und rette dich vor dem Feuer um die Ecke. Feste Hindernisse halten Flammen auf.
+Jede Bombe im Explosionsradius explodiert sofort mit.
+Im Smaragdwald warten sechs Kristalle sowie drei Pilzlinge und Eichel-Wichte zwischen Smaragd-Kristallbäumen, Leuchtpilzen und Moos-Totems; sie treten Bomben weg, werfen auf großer Entfernung alle 5 Sekunden eine normale Bombe nach Tux, legen in der Nähe Bomben ab und erhalten bei weniger als drei Gegnern über einen kleinen grünen Wirbelwind drei neue Mitstreiter. Drei Hüpf-Pilze verleihen Tux einen Tempo-Schub, betäuben nahe Gegner (und schleudern bei Bombenfeuer eine Gold-Eichel heraus), während ein freches Smaragd-Eichhörnchen über die Lichtung flitzt, Gegner benommen rempelt und Gold-Eicheln fallen lässt.
+Die Schneemänner im Schneepass springen manchmal über ein Hindernis. Der Schatten zeigt die Flugbahn.
+Im Herbsthain rennen fünf Pinguinbäume zwischen den Laubkisten umher, werfen aus weiter Entfernung zufällig alle 12 Sekunden eine runde Laubbombe nach Tux und bekommen bei weniger als drei Gegnern über einen kleinen Laubtaifun drei weitere Mitstreiter.
+Am Dornenwall greift Earth alle 2 Sekunden an, abwechselnd mit Bombe und Wurfstern.
+Auf dem Wurzelgrund wirft Dornkralle alle 3 Sekunden zwei Bomben hintereinander.
+Auf den Sturmspitzen legen Gegner in deiner Nähe (bis 5 Felder) alle 4 Sekunden eine Bombe ab.
+Außerdem werfen sie abwechselnd alle 10 Sekunden einen Wurfstern.
+In der Nebelgruft sind die Särge sprengbar, die Grabsteine nicht.
+Dort lauern Gespenster und Zombies; die Gespenster können manchmal durch einen Sarg schweben, und immer wenn nur noch zwei übrig sind, stoßen alle 5 Sekunden drei weitere an verschiedenen Stellen aus Särgen hervor. Die Zombies werfen abwechselnd alle 10 Sekunden eine Bombe auf Tux, außer er steht nah bei ihnen (bis 4 Felder).
+Am Donnergrat bewachen der Donnerfürst und vier Blitze die Kristalle; solange der Donnerfürst lebt, schlagen alle 6 Sekunden angekündigte Blitze ein.
+In der Windschlucht verschieben Sturmböen abgelegte Bomben, Cyclone ruft Wirbelwinde (die sich wegsprengen lassen) und drei Aufwind-Runen geben Tux kurzzeitig Rückenwind.
+Im Eishafen kannst du Bomben übers Eis schubsen, über Glatteisfelder schlittern, aufgetaute Hüpf-Fische fangen (oder Eiskrone damit benommen klatschen) und dich von einer frechen Möwe überraschen lassen.
+Auf dem Glutpfad lodern brennende Außenwände rund um die Arena, und fünf Teufelpinguine bewachen die Kristalle; bleiben nur zwei übrig, öffnet sich immer wieder ein kleiner Feuerball für zwei neue Gegner, und alle 10 Sekunden wirft einer eine Feuerbombe.
+Im Ascheregen hinterlässt Tux verblassende Fußspuren, sechs Ruß-Pufflinge wuseln umher, werfen alle 10 Sekunden einzeln eine große Aschekugel, brechen gelegentlich Hindernisse auf und bekommen bei nur noch zwei Gegnern immer wieder über ein kleines Feuer zwei neue Mitstreiter; niesende Aschehaufen machen Gegner benommen und glühende Asche-Klumpen schenken Bonuspunkte.
+In den Vulkan-Abschnitten Lavastrom, Feuerfestung und Magmakrater sorgen Lava-Surfsteine, Vulkan-Popcorn, Blasebalg-Pedale, fallende Comic-Ambosse und kühlende Dampf-Geysire für Trubel. Am Lavastrom treten die Lava-Frösche Bomben weg, werfen aus sicherer Entfernung gelegentlich hintereinander in zufälliger Reihenfolge glühende Lavabälle (nie in der Nahdistanz), und sobald weniger als drei Gegner übrig sind, bringt ein kleiner Feuerwirbelsturm zwei neue Gegner ins Level. In der Feuerfestung stellen sich dir drei Gegner entgegen, die Bomben wegtreten und aus großer Entfernung gelegentlich einen Wurfstern (Shuriken) werfen.
+In den Ozean-Abschnitten Korallenriff, Lagune, Perlenbucht, Tiefsee und Wrackküste warten Seifenblasen (die Kugelfische einfangen; Kugelfische überspringen gelegentlich ein Hindernis, werfen aus der Ferne alle 8 Sekunden eine Wasserbombe nach Tux, legen in seiner Nähe Wasserbomben, und alle 15 Sekunden setzt ein kleiner Wirbelwind zwei neue Kugelfische ab), Strömungspfeile, fallende Kokosnüsse, eine bis zum linken und rechten Rand befahrbare, wellige Wasser-Perlenbucht mit verbundenen Gesteinsfelsen oben und unten, Tux im kleinen Holzboot, lächelnden Riesenmuscheln, einem springenden Baby-Delfin mit Goldperlen und Muscheln, aus denen alle 12 Sekunden zufällig eine neue Qualle aufsteigt, ein riesiges Schwimmbecken mit grauem Asphalt-Rand, schwimmendem Tux, dickem Bademeister-Pinguin als Boss, werfbaren Wasserbomben, Riesen-Badeenten, Whirlpool-Düsen und Strandbällen sowie Deckkanonen, Piratenpapagei Krakel mit Golddublonen und ein Mini-Taifun nach 6 Sekunden, der drei bombenlegende Banditen-Piraten mit Augenklappe in die Deckmitte bringt.
+In den Kosmos-Abschnitten Mondstaub, Sternenfall, Nebelmeer und Schattenturm helfen Mond-Sprungkrater, Sternschnuppen-Wünsche, Nebel-Teleporter, Nebel-Leuchtfeuer (deren Lichtimpuls Traum-Irrlichter betäubt und den Weg zum Kristall weist), treibende Nebelwolken zur Nebeltarnung, Lichtrunen und sprengbare Nachtkralle-Hologramme.
+Im Schwarzen Kern helfen zwei Teleporter-Pads, ein Sprung-Bumper in der Mitte und sprengbare Mini-Drohnen, die Stahlfeder kurz verwirren. Stahlfeder wirft seine Bomben Richtung Tux, und beide können Bomben über ein Hindernis treten.
+Sammle alle Kristalle und betrete das Portal rechts unten. Bei Bossen zählt der Sieg.
+Flamme erhöht die Reichweite, Blitz das Tempo und Bombe die Bombenzahl.
+Der Schild schützt für 17 Spielsekunden. Extras gelten für den aktuellen Abschnitt.
+Die Zeitjagd hat fünf Prüfungen. Im lokalen Battle wählst du aus zwölf Arenen.
+Im Maniac-Modus kannst du Reichweite, Bombenanzahl, Zündzeit und Leben einstellen.
+Die acht Pinguinvarianten haben identische Spielwerte.
+
+
+Bei ungültigen Daten legt das Spiel vor der Reparatur neben save.json bzw.
+setup.json eine Sicherung mit der Endung .bak an. Gültige Felder bleiben
+erhalten. Scheitert die Sicherung, bleibt die betroffene Datei unverändert.
+
+PINGUIN BOMBE  ·  Version 1.0
+© 2026 R.Bruns (Mastertac)
+
+Das Spiel ist kostenlos spielbar. Beiträge über PayPal sind freiwillig.
+
+GRAFIK UND MUSIK
+
+Die Spielgrafiken und die Musik wurden mit künstlicher Intelligenz (KI)
+für Pinguin Bombe generiert.
+
+MUSIK  ·  Lizenzgebührenfreie Nutzung mit dem Spiel
+
+Die Titelmusik und die 25 Levelstücke wurden synthetisch erzeugt.
+Laut Projektdokumentation wurden keine fremden Samples, Loops oder
+Aufnahmen verwendet.
+
+Soweit R.Bruns die Rechte daran zustehen, dürfen die 26 Stücke zusammen mit dem
+Spiel ohne Lizenzgebühren genutzt, bearbeitet und weitergegeben werden, auch
+kommerziell. Eine Namensnennung für die Musik ist dafür nicht erforderlich.
+
+Diese Erlaubnis umfasst weder eine separate Veröffentlichung der Musik noch andere
+Musikfassungen. Sie erklärt die Musik nicht für gemeinfrei. Rechte Dritter bleiben
+unberührt. Die Erlaubnis für die Musik regelt nicht die Weitergabe des Spiels selbst.
+
+SOFTWARE UND SCHRIFT
+
+Für die folgenden Komponenten gelten die jeweiligen Lizenzbedingungen.
+Die vollständigen Texte lassen sich mit den Pfeiltasten links und rechts aufrufen.
+
+pygame-ce 2.5.9  ·  GNU LGPL 2.1 oder neuer
+Copyright (C) 2000-2001 Pete Shinners und weitere Mitwirkende
+Lizenz und Gewährleistungsausschluss in pygame-ce-LGPL.txt
+Quellcode https://pypi.org/project/pygame-ce/2.5.9/#files
+
+Python 3.12.14  ·  Python.txt
+QuickJS  ·  QuickJS-Engine.txt
+Python-Bindung quickjs 1.19.4  ·  quickjs-LICENSE
+PyInstaller 6.22.3  ·  PyInstaller.txt
+Noto Sans Bold  ·  SIL Open Font License 1.1  ·  Noto-Sans.txt
+
+Die Dateien pygame-ce-LICENSE.* enthalten Hinweise aus dem pygame-ce-Quellpaket.
+Nicht alle dort genannten Bibliotheken werden zwingend vom Spiel verwendet.
+
+Weitere Hinweise zu Bibliotheken der Linux-Ein-Datei-Version
+
+Brotli 1.2.1, HarfBuzz 15.1.0, SDL2_ttf 2.25.0, WavPack 5.9.0,
+libxmp 4.7.4, libsndfile 1.2.2 und libsharpyuv haben eigene Textdateien.
+Die Lizenztexte gelten jeweils für die bezeichneten Komponenten.
+
+In der Variante mit externen Bibliotheken werden Python, pygame-ce und
+QuickJS separat installiert. Dort sind die Bibliotheken nicht im Spielpaket
+enthalten. Die Hinweise dienen auch der Information über die Testumgebung.
+Die Bibliotheken können durch kompatible Fassungen ersetzt werden.

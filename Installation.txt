@@ -1,0 +1,58 @@
+Pinguin Bombe 1.0 · Linux x86-64 · R.Bruns (Mastertac)
+
+Wähle eine der beiden Ausgaben. Beide enthalten das Spiel, alle 25 Level,
+die Musik und die Lizenzansicht. Python muss nicht separat installiert werden.
+Die Befehle gelten im Ordner mit den beiden Paketdateien.
+
+APPIMAGE · DIREKT SPIELEN
+
+Die Datei in den Eigenschaften ausführbar machen und doppelklicken.
+Alternativ im Terminal starten.
+
+  chmod +x PinguinBombe-1.0-x86_64.AppImage
+  ./PinguinBombe-1.0-x86_64.AppImage
+
+Falls FUSE fehlt, funktioniert auch der Entpackmodus.
+
+  ./PinguinBombe-1.0-x86_64.AppImage --appimage-extract-and-run
+
+Das AppImage verwendet ~/.local/share/pinguin-bombe/ oder ein vorhandenes
+Profil unter ~/.local/share/penguin-bomber/. Spielstände bleiben beim
+Löschen der AppImage-Datei erhalten.
+
+FLATPAK · INSTALLIEREN
+
+Die Datei mit einer Flatpak-fähigen Softwareverwaltung öffnen oder im
+Terminal installieren. Empfohlen wird Flatpak 1.16 oder neuer.
+
+  flatpak install --user ./PinguinBombe-1.0-x86_64.flatpak
+
+Anschließend im Anwendungsmenü „Pinguin Bombe“ wählen oder so starten.
+
+  flatpak run local.mastertac.PinguinBombe
+
+Die Freedesktop-Laufzeit 25.08 muss verfügbar sein. Falls sie fehlt, kann
+die Installation eine Internetverbindung zu Flathub benötigen. Das Spiel
+selbst ist ein lokales, unsigniertes Paket ohne automatischen Updatekanal.
+
+Flatpak speichert Spielstände und Einstellungen getrennt unter
+~/.var/app/local.mastertac.PinguinBombe/.local/share/pinguin-bombe/
+Zum Übernehmen eines Spielstands beide Ausgaben schließen, vorhandene
+Dateien sichern und save.json sowie bei Bedarf setup.json aus dem bisherigen
+Profil in diesen Ordner kopieren. Einmaliges Starten legt den Ordner an.
+
+Flatpak nutzt Grafik, Eingabegeräte, Wayland bzw. X11 und den Audiodienst.
+Spezielle Controller-Funktionen mit direktem HID-Zugriff können eingeschränkt
+sein. Das Spiel benötigt zum Spielen keinen Netzwerkzugriff. Der freiwillige
+PayPal-Link öffnet eine externe Webseite im Browser.
+
+STEUERUNG
+
+Pfeiltasten bewegen Tux. Leertaste legt eine Bombe. P pausiert, F11 wechselt
+ins Vollbild und Esc führt zurück. Weitere Informationen in Spielanleitung.txt.
+
+PRÜFSUMMEN
+
+  sha256sum -c SHA256SUMS
+
+Die Prüfsummen erkennen Übertragungsfehler. Sie sind keine digitale Signatur.

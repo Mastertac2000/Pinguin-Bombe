@@ -1,0 +1,53 @@
+PINGUIN BOMBE  ·  Version 1.0
+© 2026 R.Bruns (Mastertac)
+
+Das Spiel ist kostenlos spielbar. Beiträge über PayPal sind freiwillig.
+
+GRAFIK UND MUSIK
+
+Die Spielgrafiken und die Musik wurden mit künstlicher Intelligenz (KI)
+für Pinguin Bombe generiert.
+
+MUSIK  ·  Lizenzgebührenfreie Nutzung mit dem Spiel
+
+Die Titelmusik und die 25 Levelstücke wurden synthetisch erzeugt.
+Laut Projektdokumentation wurden keine fremden Samples, Loops oder
+Aufnahmen verwendet.
+
+Soweit R.Bruns die Rechte daran zustehen, dürfen die 26 Stücke zusammen mit dem
+Spiel ohne Lizenzgebühren genutzt, bearbeitet und weitergegeben werden, auch
+kommerziell. Eine Namensnennung für die Musik ist dafür nicht erforderlich.
+
+Diese Erlaubnis umfasst weder eine separate Veröffentlichung der Musik noch andere
+Musikfassungen. Sie erklärt die Musik nicht für gemeinfrei. Rechte Dritter bleiben
+unberührt. Die Erlaubnis für die Musik regelt nicht die Weitergabe des Spiels selbst.
+
+SOFTWARE UND SCHRIFT
+
+Für die folgenden Komponenten gelten die jeweiligen Lizenzbedingungen.
+Die vollständigen Texte lassen sich mit den Pfeiltasten links und rechts aufrufen.
+
+pygame-ce 2.5.9  ·  GNU LGPL 2.1 oder neuer
+Copyright (C) 2000-2001 Pete Shinners und weitere Mitwirkende
+Lizenz und Gewährleistungsausschluss in pygame-ce-LGPL.txt
+Quellcode https://pypi.org/project/pygame-ce/2.5.9/#files
+
+Python 3.12.14  ·  Python.txt
+QuickJS  ·  QuickJS-Engine.txt
+Python-Bindung quickjs 1.19.4  ·  quickjs-LICENSE
+PyInstaller 6.22.3  ·  PyInstaller.txt
+Noto Sans Bold  ·  SIL Open Font License 1.1  ·  Noto-Sans.txt
+
+Die Dateien pygame-ce-LICENSE.* enthalten Hinweise aus dem pygame-ce-Quellpaket.
+Nicht alle dort genannten Bibliotheken werden zwingend vom Spiel verwendet.
+
+Weitere Hinweise zu Bibliotheken der Linux-Ein-Datei-Version
+
+Brotli 1.2.1, HarfBuzz 15.1.0, SDL2_ttf 2.25.0, WavPack 5.9.0,
+libxmp 4.7.4, libsndfile 1.2.2 und libsharpyuv haben eigene Textdateien.
+Die Lizenztexte gelten jeweils für die bezeichneten Komponenten.
+
+In der Variante mit externen Bibliotheken werden Python, pygame-ce und
+QuickJS separat installiert. Dort sind die Bibliotheken nicht im Spielpaket
+enthalten. Die Hinweise dienen auch der Information über die Testumgebung.
+Die Bibliotheken können durch kompatible Fassungen ersetzt werden.

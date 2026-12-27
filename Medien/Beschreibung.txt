@@ -1,0 +1,9 @@
+Pinguin Bombe · Linux x86-64 · Version 1.0
+
+Deutsch
+Nachtkralle hat den Blauen Kristall zerschlagen. Begleite Tux durch 25 Level auf fünf Planeten, kicke Bomben aus dem Weg und stell dich den Bossen. Im lokalen Battle spielen bis zu fünf Personen an einem Bildschirm. In der Zeitjagd hast du 300 Sekunden für fünf Prüfungen.
+
+English
+Nightclaw has shattered the Blue Crystal. Guide Tux through 25 levels across five planets, kick bombs out of your way and take on the bosses. Play local battles with up to five players on one screen or race through five challenges in 300 seconds.
+
+© 2026 R.Bruns (Mastertac)
